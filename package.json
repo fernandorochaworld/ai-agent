@@ -11,6 +11,7 @@
     "start": "node --env-file=.env dist/index.js",
     "dev": "node --env-file=.env --experimental-strip-types src/index.ts",
     "dev:stream": "node --env-file=.env --experimental-strip-types src/stream.ts",
+    "chat": "node --env-file=.env --experimental-strip-types src/chat.ts",
     "build": "tsc",
     "build:watch": "tsc --watch",
     "typecheck": "tsc --noEmit"
